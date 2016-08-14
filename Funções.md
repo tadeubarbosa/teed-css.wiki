@@ -8,11 +8,11 @@ As funções são encontradas dentro dos arquivos `.teedcss`.
 > Copia os atributos do elemento requisitado.
 
 
-> ex.:
+>  ex.:
 
-> .class
+>  .class
 
->     background red
+>      background red
 
 > .element
 
