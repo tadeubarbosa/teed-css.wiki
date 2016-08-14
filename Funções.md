@@ -1,4 +1,3 @@
-## Funções
 [sum](#sum), [subtract](#subtract), [divide](#divide), [multiply](#multiply), [dump](#dump)
 
 As funções são encontradas dentro dos arquivos `.teedcss`.
