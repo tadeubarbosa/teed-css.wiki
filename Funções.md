@@ -1,6 +1,26 @@
-[sum](#sum), [subtract](#subtract), [divide](#divide), [multiply](#multiply), [dump](#dump)
+[extends](#extends), [sum](#sum), [subtract](#subtract), [divide](#divide), [multiply](#multiply), [dump](#dump)
 
 As funções são encontradas dentro dos arquivos `.teedcss`.
+
+#### Extends
+> extends (class|id|element)
+
+> Copia os atributos do elemento requisitado.
+
+
+> ex.:
+
+> .class
+
+>     background red
+
+> .element
+
+>     extends .class
+
+>     color blue
+
+> .element { background:red; color:blue; }
 
 #### Sum
 > sum(_**([a-zA-Z0-9]{1,}) ([a-zA-Z0-9]{1,})**_)
